@@ -1,20 +1,20 @@
 {
   "proxima_edicao": {
-    "barra_aviso": "Próxima Edição: Sábado & Domingo • Entrada Gratuita & Pet Friendly!",
-    "data": "Início e final de cada mês",
-    "horario": "Das 16h às 20h",
-    "local": "R. Prof. José Brandão - Boa Viagem, Recife - PE"
+    "barra_aviso": "Próxima Edição: Sábado & Domingo • Entrada Gratuita & Pet Friendly! Traga a família!",
+    "data": "Início e final de cada mês, a combinar",
+    "horario": "Das 16h às 20h e 22h",
+    "local": "R. Prof. José Brandão - Boa Viagem, Recife - PE - Brasil"
   },
   "contato": {
-    "whatsapp_fale_conosco": "",
-    "whatsapp_comercial": "",
-    "email": ""
+    "whatsapp_fale_conosco": "5581900000000",
+    "whatsapp_comercial": "5581900000000",
+    "email": "teste@teste.com"
   },
   "expositor": {
     "formulario_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSfyb9uoxXGmJq9weSQP5227QX_f228UO6_tYnRLXqFsYRPBdA/viewform",
-    "manual": ""
+    "manual": "/assets/docs/spirit-island-manual-teste.pdf"
   },
   "patrocinio": {
-    "midia_kit": ""
+    "midia_kit": "/assets/docs/manual-teste.pdf"
   }
 }
