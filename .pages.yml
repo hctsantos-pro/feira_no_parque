@@ -1,0 +1,96 @@
+# Formulário de edição do Pages CMS (https://pagescms.org)
+media:
+  - name: documentos
+    label: Documentos (PDF)
+    input: assets/docs
+    output: /assets/docs
+    extensions: [pdf]
+    rename: safe
+
+content:
+  - name: dados_feira
+    label: Dados da Feira
+    type: file
+    path: assets/js/dados_feira.json
+    format: json
+    fields:
+      - name: proxima_edicao
+        label: Próxima edição
+        type: object
+        fields:
+          - name: barra_aviso
+            label: Aviso no topo do site
+            description: "Texto completo da faixa. Exemplo: Próxima Edição: Sábado & Domingo • Entrada Gratuita & Pet Friendly!"
+            type: string
+            required: true
+          - name: data
+            label: Data
+            description: "Exemplo: 15 e 16 de Novembro"
+            type: string
+            required: true
+          - name: horario
+            label: Horário
+            description: "Exemplo: Das 16h às 20h"
+            type: string
+            required: true
+          - name: local
+            label: Local
+            description: "Muda apenas o texto. O mapa e o botão do Google Maps não mudam."
+            type: string
+            required: true
+
+      - name: contato
+        label: Contatos
+        type: object
+        fields:
+          - name: whatsapp_fale_conosco
+            label: WhatsApp do Fale Conosco
+            description: "Só números, com 55 e DDD. Exemplo: 5581900000000. Vazio: os botões somem do site."
+            type: string
+            pattern:
+              regex: "^(55[0-9]{10,11})?$"
+              message: "Use só números, começando com 55 e o DDD."
+          - name: whatsapp_comercial
+            label: WhatsApp Comercial
+            description: "Usado em “Falar com Comercial”. Só números, com 55 e DDD."
+            type: string
+            pattern:
+              regex: "^(55[0-9]{10,11})?$"
+              message: "Use só números, começando com 55 e o DDD."
+          - name: email
+            label: E-mail comercial
+            type: string
+            pattern:
+              regex: "^([^@ ]+@[^@ ]+[.][^@ ]+)?$"
+              message: "Digite um e-mail válido."
+
+      - name: expositor
+        label: Expositores
+        type: object
+        fields:
+          - name: formulario_inscricao
+            label: Link do formulário de inscrição
+            description: "Cole o link completo, começando com https://. Vazio: o botão some do site."
+            type: string
+            pattern:
+              regex: "^(https://[^ ]+)?$"
+              message: "O link deve começar com https://"
+          - name: manual
+            label: Manual do Expositor (PDF)
+            description: "Vazio: o site mostra o resumo do manual."
+            type: file
+            options:
+              media: documentos
+              extensions: [pdf]
+
+      - name: patrocinio
+        label: Patrocínio
+        type: object
+        fields:
+          - name: midia_kit
+            label: Mídia Kit (PDF)
+            description: "Vazio: o botão pede o Mídia Kit pelo WhatsApp Comercial."
+            type: file
+            options:
+              media: documentos
+              extensions: [pdf]

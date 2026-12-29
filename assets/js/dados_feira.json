@@ -1,0 +1,20 @@
+{
+  "proxima_edicao": {
+    "barra_aviso": "Próxima Edição: Sábado & Domingo • Entrada Gratuita & Pet Friendly!",
+    "data": "Início e final de cada mês",
+    "horario": "Das 16h às 20h",
+    "local": "R. Prof. José Brandão - Boa Viagem, Recife - PE"
+  },
+  "contato": {
+    "whatsapp_fale_conosco": "",
+    "whatsapp_comercial": "",
+    "email": ""
+  },
+  "expositor": {
+    "formulario_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSfyb9uoxXGmJq9weSQP5227QX_f228UO6_tYnRLXqFsYRPBdA/viewform",
+    "manual": ""
+  },
+  "patrocinio": {
+    "midia_kit": ""
+  }
+}
